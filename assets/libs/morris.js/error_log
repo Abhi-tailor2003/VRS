@@ -1,0 +1,70 @@
+[19-Dec-2024 02:23:57 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 168
+[19-Dec-2024 02:23:57 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 169
+[19-Dec-2024 02:23:57 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 486
+[19-Dec-2024 02:23:57 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 491
+[19-Dec-2024 02:23:57 America/Boise] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php:497
+Stack trace:
+#0 /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php(170): get_allowed_on_network(NULL, false)
+#1 /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php(1072): handle_content_type(false)
+#2 {main}
+  thrown in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 497
+[19-Dec-2024 02:23:59 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 168
+[19-Dec-2024 02:23:59 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 169
+[19-Dec-2024 02:23:59 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 486
+[19-Dec-2024 02:23:59 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 491
+[19-Dec-2024 02:23:59 America/Boise] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php:497
+Stack trace:
+#0 /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php(170): get_allowed_on_network(NULL, false)
+#1 /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php(1072): handle_content_type(false)
+#2 {main}
+  thrown in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 497
+[19-Dec-2024 02:24:01 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 168
+[19-Dec-2024 02:24:01 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 169
+[19-Dec-2024 02:24:01 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 486
+[19-Dec-2024 02:24:01 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 491
+[19-Dec-2024 02:24:01 America/Boise] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php:497
+Stack trace:
+#0 /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php(170): get_allowed_on_network(NULL, false)
+#1 /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php(1072): handle_content_type(false)
+#2 {main}
+  thrown in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 497
+[19-Dec-2024 02:24:02 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 168
+[19-Dec-2024 02:24:02 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 169
+[19-Dec-2024 02:24:02 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 486
+[19-Dec-2024 02:24:02 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 491
+[19-Dec-2024 02:24:02 America/Boise] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php:497
+Stack trace:
+#0 /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php(170): get_allowed_on_network(NULL, false)
+#1 /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php(1072): handle_content_type(false)
+#2 {main}
+  thrown in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 497
+[19-Dec-2024 02:24:03 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 168
+[19-Dec-2024 02:24:03 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 169
+[19-Dec-2024 02:24:03 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 486
+[19-Dec-2024 02:24:03 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 491
+[19-Dec-2024 02:24:03 America/Boise] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php:497
+Stack trace:
+#0 /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php(170): get_allowed_on_network(NULL, false)
+#1 /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php(1072): handle_content_type(false)
+#2 {main}
+  thrown in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 497
+[19-Dec-2024 02:24:06 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 168
+[19-Dec-2024 02:24:06 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 169
+[19-Dec-2024 02:24:06 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 486
+[19-Dec-2024 02:24:06 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 491
+[19-Dec-2024 02:24:06 America/Boise] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php:497
+Stack trace:
+#0 /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php(170): get_allowed_on_network(NULL, false)
+#1 /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php(1072): handle_content_type(false)
+#2 {main}
+  thrown in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 497
+[19-Dec-2024 02:24:07 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 168
+[19-Dec-2024 02:24:07 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 169
+[19-Dec-2024 02:24:07 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 486
+[19-Dec-2024 02:24:07 America/Boise] PHP Warning:  Trying to access array offset on value of type bool in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 491
+[19-Dec-2024 02:24:07 America/Boise] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php:497
+Stack trace:
+#0 /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php(170): get_allowed_on_network(NULL, false)
+#1 /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php(1072): handle_content_type(false)
+#2 {main}
+  thrown in /home1/thrsprot/public_html/admin/assets/libs/morris.js/ynystryr.php on line 497

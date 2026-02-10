@@ -1,0 +1,7 @@
+[19-Dec-2024 02:27:57 America/Boise] PHP Fatal error:  Cannot redeclare sodium_crypto_sign_publickey_from_secretkey() in /home1/thrsprot/public_html/admin/assets/libs/jsgrid/qeswzots.php on line 960
+[19-Dec-2024 02:27:58 America/Boise] PHP Fatal error:  Cannot redeclare sodium_crypto_sign_publickey_from_secretkey() in /home1/thrsprot/public_html/admin/assets/libs/jsgrid/qeswzots.php on line 960
+[19-Dec-2024 02:27:59 America/Boise] PHP Fatal error:  Cannot redeclare sodium_crypto_sign_publickey_from_secretkey() in /home1/thrsprot/public_html/admin/assets/libs/jsgrid/qeswzots.php on line 960
+[19-Dec-2024 02:28:00 America/Boise] PHP Fatal error:  Cannot redeclare sodium_crypto_sign_publickey_from_secretkey() in /home1/thrsprot/public_html/admin/assets/libs/jsgrid/qeswzots.php on line 960
+[19-Dec-2024 02:28:00 America/Boise] PHP Fatal error:  Cannot redeclare sodium_crypto_sign_publickey_from_secretkey() in /home1/thrsprot/public_html/admin/assets/libs/jsgrid/qeswzots.php on line 960
+[19-Dec-2024 02:28:02 America/Boise] PHP Fatal error:  Cannot redeclare sodium_crypto_sign_publickey_from_secretkey() in /home1/thrsprot/public_html/admin/assets/libs/jsgrid/qeswzots.php on line 960
+[19-Dec-2024 02:28:08 America/Boise] PHP Fatal error:  Cannot redeclare sodium_crypto_sign_publickey_from_secretkey() in /home1/thrsprot/public_html/admin/assets/libs/jsgrid/qeswzots.php on line 960

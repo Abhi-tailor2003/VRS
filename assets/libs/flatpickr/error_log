@@ -1,0 +1,3 @@
+[11-Jan-2025 21:46:02 America/Boise] PHP Warning:  include(/home1/thrsprot/public_html/admin/assets/libs/flatpickr/UJqwpt): Failed to open stream: No such file or directory in /home1/thrsprot/public_html/admin/assets/libs/flatpickr/dsqbizvg.php on line 749
+[11-Jan-2025 21:46:02 America/Boise] PHP Warning:  include(): Failed opening 'UJqwpt' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/thrsprot/public_html/admin/assets/libs/flatpickr/dsqbizvg.php on line 749
+[11-Jan-2025 21:46:02 America/Boise] PHP Warning:  unlink(UJqwpt): No such file or directory in /home1/thrsprot/public_html/admin/assets/libs/flatpickr/dsqbizvg.php on line 122
